@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Shia Duas</title>
+  <script>
+    sessionStorage.redirect = location.href;
+  </script>
+  <meta http-equiv="refresh" content="0;URL='/shia-islamic-website/'">
+</head>
+<body>
+  <h2>Redirecting...</h2>
+  <script>
+    var path = sessionStorage.redirect;
+    if (path) {
+      var segments = path.split('/');
+      var page = segments.slice(3).join('/');
+      if (page) window.location.href = '/shia-islamic-website/#' + page;
+    }
+  </script>
+</body>
+</html>

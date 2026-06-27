@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">shia-islamic-website</string>
+    <string name="title_activity_main">shia-islamic-website</string>
+    <string name="package_name">com.hussaini.app</string>
+    <string name="custom_url_scheme">com.hussaini.app</string>
+</resources>
